@@ -4,6 +4,11 @@ The section for each version is shown in the in-app update pop-up and on the rel
 Each version groups its changes under `### New features`, `### Improvements` and `### Fixes`.
 Add changes under `## Unreleased`; the release workflow uses it for a version without its own section.
 
+## 0.1.2
+
+### Fixes
+- Release builds are now properly obfuscated (0.1.1 shipped without it)
+
 ## 0.1.1
 
 ### Improvements
